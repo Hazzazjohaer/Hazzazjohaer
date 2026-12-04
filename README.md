@@ -1,16 +1,19 @@
-## Hi there 👋
+Mechanical engineering graduate of the Islamic University of Technology (IUT), Gazipur, Bangladesh.
+This profile collects my engineering projects in one place: CAD design, FEA, machine learning and computational aerodynamics.
 
-<!--
-**Hazzazjohaer/Hazzazjohaer** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**What I work with**
+- **Python:** NumPy, pandas, scikit-learn, Matplotlib, ANN models
+- **CAD and rendering:** SolidWorks, KeyShot
+- **FEA:** ANSYS (static structural, modal)
+- **Other:** MATLAB, EES, XFOIL, LaTeX, Git
 
-Here are some ideas to get you started:
+**What you will find here**
+- Vibration-based predictive maintenance with an ANN (90% fault-classification accuracy)
+- Source and vortex panel methods validated against XFOIL
+- CAD models: robotic arm, jet engine, hexagonal lattice shell, trolley chair
+- ANSYS modal and structural simulations
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Links**
+- CAD models: [GrabCAD](https://grabcad.com/hazzaz.johaer.alamin-2)
+- LinkedIn: [hazzaz-johaer-alamin](https://linkedin.com/in/hazzaz-johaer-alamin)
+- Email: hazzazjohaer@iut-dhaka.edu
